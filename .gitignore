@@ -1,0 +1,7 @@
+.env
+*.db
+*.log
+*.html
+last_jobs_brief.txt
+__pycache__/
+*.pyc
